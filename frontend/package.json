@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.4",
+    "@vitejs/plugin-react": "^6.2.1",
+    "autoprefixer": "^10.6.2",
+    "postcss": "^8.5.32",
+    "socket.io-client": "^4.8.4",
+    "tailwindcss": "^4.3.4",
+    "vite": "^8.3.5"
+  },
+  "name": "frontend",
+  "version": "1.0.0",
+  "main": "connect.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
